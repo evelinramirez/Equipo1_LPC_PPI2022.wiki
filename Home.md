@@ -5,4 +5,9 @@ Happy place es una página web que ayuda a que tus mascotas estén en un muy bue
 * Evelin lorena ramirez barrera
 * Ibel yasiri porras mosquera
 * Mariana higuita guisao
+## Grado:
+11°2
+## Media técnica auxiliar en sistemas informáticos 
+## Medellín, Colombia
+## 2022
 
