@@ -1,6 +1,6 @@
 # HAPPY PLACE
 ## Diagrama de Espina de Pescado
-![](![espina de pescado](https://user-images.githubusercontent.com/108761237/200128938-2d94d634-32a4-424c-bfa8-3c17893e960f.png))
+![](![espina de pescado](https://user-images.githubusercontent.com/108761237/200129066-ce0c8799-975d-40c4-88f6-fb19c9d2ebcc.png))
 ## Declaración de la situación del problema
 Las niñeras son muy complicadas para contactar,aunque pueden ser un poco mas caras por la forma de cobrar,ya que ellas cobra por horas y te pueden llegar hasta cobrar 200.000 por un dia 
 ## dentificación de los interesados
