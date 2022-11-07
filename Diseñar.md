@@ -3,7 +3,7 @@ Celular:https://miro.com/app/board/uXjVOkOvVC0=/
 
 Computador:https://miro.com/app/board/uXjVOjgy4DA=/
 ## Historias de usuario y Criterios de aceptación
-
+https://www.figma.com/file/W3EqHbhQ5wXYTMjffX5vLb/Untitled?node-id=0%3A1
 ## Mapa de Historias de Usuario
 ![](https://user-images.githubusercontent.com/108761237/200340497-ba3b254d-8d88-43e7-b2ae-9cf1f4887192.jpg)
 ## Flujo de tareas
