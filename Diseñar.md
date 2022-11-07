@@ -1,4 +1,4 @@
-## ## Prototipo de baja fidelidad
+##  Prototipo de baja fidelidad
 ## Historias de usuario y Criterios de aceptación
 ## Mapa de Historias de Usuario
 ## Flujo de tareas
