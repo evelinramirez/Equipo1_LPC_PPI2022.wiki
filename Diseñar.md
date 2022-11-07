@@ -1,5 +1,6 @@
 # Prototipo de baja fidelidad
 Celular:https://miro.com/app/board/uXjVOkOvVC0=/
+
 Computador:https://miro.com/app/board/uXjVOjgy4DA=/
 ## Historias de usuario y Criterios de aceptación
 
