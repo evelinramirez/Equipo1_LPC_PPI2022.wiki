@@ -20,4 +20,5 @@ Personas que usarán el sistema:
 ![identificacion de interesados](https://user-images.githubusercontent.com/108761237/200128960-da715059-95d1-43a6-a9c1-4913bf9862ad.PNG)
 ## Visión del producto
 ## TABLERO VISIÓN DEL PRODUCTO
-## Validación con al menos 5 usuarios
+## Validación con usuarios
+https://docs.google.com/forms/d/1P8OdZOxxrWM3WqHkkQSv8YNeXsHh0RNH-8sVsmOSLjo/edit
