@@ -7,8 +7,7 @@ Las niñeras son muy complicadas para contactar,aunque pueden ser un poco mas ca
 Personas que usarán el sistema:
 ⇝Usuarios:
 * Niñeras
-* 
-⇝Administradores del sistema:
+## Administradores del sistema:
 * Evelin Lorena Ramirez Barrera.
 * Ibel Yasiri Porras Mosquera.
 * Mariana Higuita Guisao.
