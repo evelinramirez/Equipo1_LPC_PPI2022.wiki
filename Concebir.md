@@ -5,7 +5,7 @@
 Las niñeras son muy complicadas para contactar,aunque pueden ser un poco mas caras por la forma de cobrar,ya que ellas cobra por horas y te pueden llegar hasta cobrar 200.000 por un dia 
 ## dentificación de los interesados
 Personas que usarán el sistema:
-⇝Usuarios:
+⇝Usuarios
 ⇝Niñeras
 ## Administradores del sistema:
 * Evelin Lorena Ramirez Barrera.
