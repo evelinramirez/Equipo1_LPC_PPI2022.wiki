@@ -21,7 +21,7 @@ Personas que usarán el sistema
 ## Visión del producto
 Es una página para las personas que tiene que salir de urgencia y no tiene quien les cuide sus mascotas;Se llama HAPPY PLACE,es una aplicación móvil que permitirá buscar con mas facilidad niñeras para tu mascotas,también les facilitara tiempo de búsqueda en un lugar seguro para tu compañera les brindara varios paquetes para que elijas el mejor para ti y tu compañero. 
 ## TABLERO VISIÓN DEL PRODUCTO
-(![tablero vision](https://user-images.githubusercontent.com/108761237/201191562-b37fffbf-bd74-4675-b237-ca3ec851cb40.png)
+![tablero vision](https://user-images.githubusercontent.com/108761237/201191562-b37fffbf-bd74-4675-b237-ca3ec851cb40.png)
 
 ## Validación de usuarios
 https://docs.google.com/forms/d/1P8OdZOxxrWM3WqHkkQSv8YNeXsHh0RNH-8sVsmOSLjo/edit
